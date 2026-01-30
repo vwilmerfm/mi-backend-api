@@ -1,0 +1,39 @@
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T17:56:37.271Z","type":"INSERT"}
+{"code":"42703","error":"no existe la columna «reason» en la relación «failed_login_attempts»","level":"error","message":"Error de consulta de base de datos","query":"INSERT INTO failed_login_attempts (email, ip_address, user_agent, reason) VALUES ($1, $2, $3, $4)...","timestamp":"2025-08-27T17:56:37.281Z"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T17:56:37.283Z","type":"UPDATE"}
+{"level":"info","message":"Transacción completada exitosamente","queryCount":2,"timestamp":"2025-08-27T18:23:25.573Z"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T18:23:25.585Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T18:23:25.599Z","type":"DELETE"}
+{"level":"info","message":"Transacción completada exitosamente","queryCount":2,"timestamp":"2025-08-27T18:27:05.282Z"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T18:27:05.291Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T18:27:05.296Z","type":"DELETE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:14:54.927Z","type":"INSERT"}
+{"code":"42703","error":"no existe la columna «reason» en la relación «failed_login_attempts»","level":"error","message":"Error de consulta de base de datos","query":"INSERT INTO failed_login_attempts (email, ip_address, user_agent, reason) VALUES ($1, $2, $3, $4)...","timestamp":"2025-08-27T20:14:54.938Z"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:14:54.939Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:15:12.684Z","type":"INSERT"}
+{"code":"42703","error":"no existe la columna «reason» en la relación «failed_login_attempts»","level":"error","message":"Error de consulta de base de datos","query":"INSERT INTO failed_login_attempts (email, ip_address, user_agent, reason) VALUES ($1, $2, $3, $4)...","timestamp":"2025-08-27T20:15:12.685Z"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:15:12.687Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:16:04.971Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:16:04.978Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:16:04.985Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T20:16:04.996Z","type":"DELETE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:16:05.001Z","type":"INSERT"}
+{"level":"info","message":"Transacción completada exitosamente","queryCount":2,"timestamp":"2025-08-27T20:29:15.598Z"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:29:15.611Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T20:29:15.618Z","type":"DELETE"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:33:57.039Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:33:57.050Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:33:57.057Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T20:33:57.063Z","type":"DELETE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:33:57.067Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:34:22.947Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T20:34:22.954Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:34:22.958Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando DELETE operacion","timestamp":"2025-08-27T20:34:22.962Z","type":"DELETE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T20:34:22.964Z","type":"INSERT"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T22:45:05.406Z","type":"INSERT"}
+{"code":"42703","error":"no existe la columna «reason» en la relación «failed_login_attempts»","level":"error","message":"Error de consulta de base de datos","query":"INSERT INTO failed_login_attempts (email, ip_address, user_agent, reason) VALUES ($1, $2, $3, $4)...","timestamp":"2025-08-27T22:45:05.419Z"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T22:45:05.421Z","type":"UPDATE"}
+{"level":"info","message":"Ejecutando INSERT operacion","timestamp":"2025-08-27T22:51:34.363Z","type":"INSERT"}
+{"code":"42703","error":"no existe la columna «reason» en la relación «failed_login_attempts»","level":"error","message":"Error de consulta de base de datos","query":"INSERT INTO failed_login_attempts (email, ip_address, user_agent, reason) VALUES ($1, $2, $3, $4)...","timestamp":"2025-08-27T22:51:34.371Z"}
+{"level":"info","message":"Ejecutando UPDATE operacion","timestamp":"2025-08-27T22:51:34.373Z","type":"UPDATE"}
